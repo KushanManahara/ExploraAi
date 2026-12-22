@@ -30,7 +30,7 @@ greenlet==3.0.3
 grpcio==1.62.2
 grpcio-status==1.62.2
 httplib2==0.22.0
-idna==3.7
+idna==3.15
 ipykernel==6.29.4
 ipython==8.24.0
 jedi==0.19.1
